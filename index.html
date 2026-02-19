@@ -54,15 +54,10 @@
         z-index: 2;
         background: rgba(255, 255, 255, 0.9);
         padding: 40px 30px;
-        border-radius: 0; /* ما عادش card صغير */
+        border-radius: 20px;
         text-align: center;
-        box-shadow: none; /* نحيو الظل */
-        width: 100vw; /* عرض الشاشة الكل */
-        height: 100vh; /* طول الشاشة الكل */
-        display: flex; /* باش نوسّط المحتوى */
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        width: min(90%, 420px);
         animation: pop 0.8s ease;
       }
 
@@ -78,28 +73,28 @@
       }
 
       h1 {
-        margin: 0 0 40px;
+        margin: 0 0 20px;
         color: #e11d48;
-        font-size: clamp(32px, 6vw, 64px); /* يكبر حسب حجم الشاشة */
+        font-size: 32px;
       }
 
       .buttons {
-        margin-top: 40px;
-        display: flex;
-        justify-content: center;
+        margin-top: 30px;
+        display: flex; /* 🔥 في نفس السطر */
+        justify-content: center; /* وسط الكارد */
         align-items: center;
-        gap: 40px; /* مسافة أكبر بين Yes و No */
+        gap: 24px; /* مسافة بين الزرين */
       }
 
       button {
         border: none;
-        width: min(40vw, 260px); /* يتكبّر في الشاشات الكبيرة */
-        height: 70px;
-        font-size: 22px;
-        border-radius: 999px;
+        width: 160px; /* 🔥 نفس العرض */
+        height: 56px; /* 🔥 نفس الارتفاع */
+        font-size: 18px;
+        border-radius: 999px; /* pill shape كي الصورة */
         cursor: pointer;
         transition: box-shadow 0.2s;
-        position: relative;
+        position: relative; /* 🔥 عادي داخل flex */
       }
 
       #yesBtn:active {
